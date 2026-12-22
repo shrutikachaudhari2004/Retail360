@@ -1,0 +1,10 @@
+RETAIL360 - DAY 1 KPI REPORT
+============================
+
+Total Sales: 2297200.86
+Total Profit: 286397.02
+Total Orders: 5009
+Total Quantity: 37873
+Average Order Value: 458.61
+Profit Margin: 12.47%
+Cleaned Rows: 9994
