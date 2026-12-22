@@ -1,0 +1,36 @@
+
+=========================================
+       RETAIL360 BUSINESS INSIGHTS
+                 DAY 2
+=========================================
+
+1. TOTAL SALES: $2,297,200.86
+
+2. TOTAL PROFIT: $286,397.02
+
+3. BEST PERFORMING REGION:
+   West
+   Sales: $725,457.82
+
+4. BEST PERFORMING CATEGORY:
+   Technology
+   Sales: $836,154.03
+
+5. MOST PROFITABLE SUB-CATEGORY:
+   Copiers
+   Profit: $55,617.82
+
+6. LOWEST PROFIT SUB-CATEGORY:
+   Tables
+   Profit: $-17,725.48
+
+7. BEST SALES MONTH:
+   2017-11
+   Sales: $118,447.82
+
+8. LOSS-MAKING PRODUCTS:
+   301 products have negative total profit.
+
+=========================================
+          DAY 2 COMPLETED
+=========================================
